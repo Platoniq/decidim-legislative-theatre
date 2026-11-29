@@ -1,1 +1,1 @@
-FROM decidim/decidim:0.32.2
+FROM decidim/decidim:0.32.3
